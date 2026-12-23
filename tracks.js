@@ -384,10 +384,6 @@ window.TRACKS = [
   "group": "",
   "badges": [
    {
-    "text": "Unreleased",
-    "kind": "unreleased"
-   },
-   {
     "text": "Harpadia",
     "kind": ""
    }
@@ -2505,6 +2501,249 @@ window.TRACKS = [
   "zh": "",
   "path": "audio/extra/Fashion_07_2026Xmas/Fashion_07_2026Xmas__327974651_150.ogg",
   "section": "fashion",
+  "group": "",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "Theme 1",
+  "zh": "",
+  "path": "audio/extra/Activity_033_ReBlade_kr/Activity_033_ReBlade_kr__925658377_173.ogg",
+  "section": "events",
+  "group": "ReBlade (KR)",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "Theme 2",
+  "zh": "",
+  "path": "audio/extra/Activity_033_ReBlade_kr/Activity_033_ReBlade_kr__955449590_173.ogg",
+  "section": "events",
+  "group": "ReBlade (KR)",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "Railgun",
+  "zh": "",
+  "path": "audio/extra/Activity_035_Railgun/Activity_035_Railgun__927957800_173.ogg",
+  "section": "events",
+  "group": "",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "Adventure Quest",
+  "zh": "",
+  "path": "audio/extra/Activity_037_AdvenQuest/Activity_037_AdvenQuest__458956458_173.ogg",
+  "section": "events",
+  "group": "",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "Nocturne",
+  "zh": "",
+  "path": "audio/extra/Fashion_05_nocturne/Fashion_05_nocturne__362894621_173.ogg",
+  "section": "fashion",
+  "group": "",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "ReBlade (KR)",
+  "zh": "",
+  "path": "audio/extra/Launch_26_ReBlade_kr/Launch_26_ReBlade_kr__382913079_173.ogg",
+  "section": "interface",
+  "group": "Login Screen",
+  "badges": [],
+  "sort": 26
+ },
+ {
+  "name": "Season 7",
+  "zh": "",
+  "path": "audio/extra/Launch_28_Season7/Launch_28_Season7__224075172_173.ogg",
+  "section": "interface",
+  "group": "Login Screen",
+  "badges": [],
+  "sort": 28
+ },
+ {
+  "name": "Railgun",
+  "zh": "",
+  "path": "audio/extra/Launch_29_Railgun/Launch_29_Railgun__25824956_173.ogg",
+  "section": "interface",
+  "group": "Login Screen",
+  "badges": [],
+  "sort": 29
+ },
+ {
+  "name": "Nova · Variation 3",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__128244212_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 3
+ },
+ {
+  "name": "Nova",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__234119791_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 0
+ },
+ {
+  "name": "Theme 4",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__459680221_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 4
+ },
+ {
+  "name": "Theme 1",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__516570202_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 1
+ },
+ {
+  "name": "Theme 5",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__520157397_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 5
+ },
+ {
+  "name": "Nova · Variation 9",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__543079901_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 9
+ },
+ {
+  "name": "Nova · Variation 4",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__593738645_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 4
+ },
+ {
+  "name": "Nova · Variation 7",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__645680026_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 7
+ },
+ {
+  "name": "Theme 2",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__655399651_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 2
+ },
+ {
+  "name": "Interlude 1",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__660416803_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 7
+ },
+ {
+  "name": "Theme 3",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__819283059_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 3
+ },
+ {
+  "name": "Nova · Variation 5",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__831581686_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 5
+ },
+ {
+  "name": "Nova · Variation 2",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__840827092_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 2
+ },
+ {
+  "name": "Interlude 2",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__883621829_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 8
+ },
+ {
+  "name": "Nova · Variation 8",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__885111259_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 8
+ },
+ {
+  "name": "Theme 6",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__925302750_173.ogg",
+  "section": "seasons",
+  "group": "Season 7",
+  "badges": [],
+  "sort": 6
+ },
+ {
+  "name": "Nova · Variation 6",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__937753496_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 6
+ },
+ {
+  "name": "Nova · Variation 1",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07/Version_007_Season_07__94884578_173.ogg",
+  "section": "kingdoms",
+  "group": "Nova · Season 7",
+  "badges": [],
+  "sort": 1
+ },
+ {
+  "name": "Season 7 Preview",
+  "zh": "",
+  "path": "audio/extra/Version_007_Season_07_preview/Version_007_Season_07_preview__892892250_173.ogg",
+  "section": "seasons",
   "group": "",
   "badges": [],
   "sort": 0

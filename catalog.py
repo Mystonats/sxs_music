@@ -195,7 +195,6 @@ def present_named(title: str, memo: str, map_name: str | None, bgm_id, extra_bad
     if "伴奏" in blob:
         badges.append({"text": "Instrumental", "kind": ""})
     if map_name == "Whimsy World":
-        badges.append({"text": "Unreleased", "kind": "unreleased"})
         badges.append({"text": "Harpadia", "kind": ""})
     if map_name:
         name, zh = map_name, memo or ""

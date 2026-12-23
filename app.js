@@ -38,7 +38,7 @@ const SECTIONS = [
   {
     id: "seasons",
     title: "Season themes",
-    blurb: "Extra Season 4 and Season 5 music, plus the Season 6 preview. Untitled besides the season.",
+    blurb: "Season 4–7 themes, previews and interludes. Find Nova’s map music under Kingdoms of Kanstein.",
     open: false,
   },
   {
